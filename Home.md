@@ -9,4 +9,24 @@ Als Allererstes bitte die Datenbank aufsetzen. Der SQL-Skript ist eingecheckt un
 
 Der Wildfly-Server ist ebenfalls eingecheckt. An ihm müssen keine Anpassungen vorgenommen werden. Sie können sich jedoch das ear File selbst bauen und auf den Server deployen. Das sollte funktionieren.
 
+## Bedienung
+Admin
+Der Admin hat 4 Seiten, die man aufrufen kann. 
+http://localhost:8080/Hockey-main/player_list.jsf
+http://localhost:8080/Hockey-main/player_create.jsf
+http://localhost:8080/Hockey-main/player_edit.jsf
+http://localhost:8080/Hockey-main/game_create.jsf
+
+Die ersten 3 Seiten ermöglichen das Erstellen, Editieren und Auflistung aller Spieler. 
+Mit der letzten Seite kann man ein Spiel in die Datenbank eintragen. Eine Auflistung der Spiele im Frontend gibt es nocht nicht.
+
+Frontend
+http://localhost:8080/Hockey-web/player.htm?id=1
+http://localhost:8080/Hockey-web/all_players.htm
+Mit den beiden Seiten kann man die einzelnen Spieler ansehen und alle Spieler aufgelistet bekommen.
+Mit der ersten Seite habe ich folgende Seite nachgemacht : https://www.nhl.com/player/alex-ovechkin-8471214
+
+
+
 Bei Fragen oder Anregungen können Sie sich jederzeit an mich wenden.
+Vielen Dank für die Mühe.
