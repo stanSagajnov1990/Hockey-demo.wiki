@@ -4,3 +4,6 @@ Ich habe für Sie schnell eine Beispielapplikation geschrieben, die meine Fähig
 
 Die ganze Applikation ist auf Basis von JEE Techonologien gebaut. Als Persistenzschicht benutze ich JPA mit Hibernate als Provider. Alle Datenbankanfragen vom Admin und Frontend werden mithilfe der EJBs abgewickelt. Im Admin und im Frontend kommen JSF bzw. Spring MVC zum Einsatz.
 
+## Installation
+Als Allererste bitte die Datenbank aufsetzen. Der SQL-Skript ist eingecheckt und befindet sich in der sql/data.sql-Datei. Die DataSource auf dem Server enthält folgende Connection URL: jdbc:sqlserver://localhost:1433;DatabaseName=Hockey;
+Der Wildfly-Server ist ebenfalls eingecheckt. 
